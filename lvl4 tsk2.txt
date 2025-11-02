@@ -1,0 +1,12 @@
+#include <iostream>
+using namespace std;
+int main(){
+    int say;
+    int n;
+    cin >> n;
+    while (n>0){
+         say=say+1;
+         n=n/10;
+    }
+    cout << say;
+}

@@ -1,0 +1,20 @@
+#include <iostream>
+using namespace std;
+int main() {
+    int eded;
+    int en_boyuk;
+    cin >> eded;
+    if (eded != 0) {
+        en_boyuk = eded;
+    } else {
+        cout << "0" << endl;
+        return 0;
+    }
+    while (eded != 0) {
+        if (eded > en_boyuk) {
+            en_boyuk = eded;
+        }
+        cin >> eded;
+    }
+    cout << en_boyuk << endl;
+}

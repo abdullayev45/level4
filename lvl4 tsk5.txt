@@ -1,0 +1,14 @@
+#include <iostream>
+using namespace std;
+int main() {
+    int n;
+    int say = 0;
+    cout << "Eded: ";
+    cin >> n;
+    for (int i = 1; i <= n; i++) {
+        if (n % i == 0) {
+            say++;
+        }
+    }
+    cout << say << endl;
+}

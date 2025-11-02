@@ -1,0 +1,18 @@
+#include <iostream>
+using namespace std;
+int main() {
+    int max = 1000;
+    int a = 0;
+    int b = 1;
+    int novbeti = 0;
+    cout << a << endl;
+    cout << b << endl;
+    while (novbeti < max) {
+        novbeti = a + b;
+        if (novbeti < max) {
+            cout << novbeti << endl;
+        }
+        a = b;
+        b = novbeti;
+    }
+}

@@ -1,0 +1,25 @@
+#include <iostream>
+using namespace std;
+int main() {
+    int n;
+    cout << "Eded: ";
+    cin >> n;
+    int t = n;
+    int cut_cem = 0;
+    int tek_cem = 0;
+    int saygac = 0;
+    while (t > 0) {
+        int reqem = t % 10;
+        if (saygac % 2 == 0) {
+            cut_cem += reqem;
+        } 
+        else {
+            tek_cem += reqem;
+        }
+        t = t / 10;
+        saygac++;
+    }
+    cout << "Cut movqelerdeki reqemlerin cemi: " << cut_cem << endl;
+    cout << "Tek movqelerdeki reqemlerin cemi: " << tek_cem << endl;
+
+}

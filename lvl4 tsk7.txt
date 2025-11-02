@@ -1,0 +1,18 @@
+#include <iostream>
+using namespace std;
+int main() {
+    for (int n = 100; n <= 999; n++) {
+        int orijinal_eded = n;
+        int cem = 0;
+        int reqem;
+        int t = n;
+        while (t > 0) {
+            reqem = t % 10;
+            cem += reqem * reqem * reqem; 
+            t = t / 10;
+        }
+        if (cem == orijinal_eded) {
+            cout << orijinal_eded << endl;
+        }
+    }
+}

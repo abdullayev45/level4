@@ -1,0 +1,33 @@
+#include <iostream>
+using namespace std;
+int main() {
+    int N;
+    cout << "N: ";
+    cin >> N;
+    if (N <= 0) {
+        return 0;
+    }
+    int eded;
+    int cem = 0;
+    int enKicik = 0;
+    int enBoyuk = 0;
+    for (int i = 0; i < N; i++) {
+        cout << i + 1 << ": ";
+        cin >> eded; 
+        if (i == 0) {
+            enBoyuk = eded;
+            enKicik = eded;
+        }
+        cem += eded; 
+        if (eded > enBoyuk) {
+            enBoyuk = eded;
+        }
+        if (eded < enKicik) {
+            enKicik = eded;
+        }
+    }
+    double orta = (double)cem / N; 
+    cout << enBoyuk << endl;
+    cout << enKicik << endl;
+    cout << orta << endl;
+}

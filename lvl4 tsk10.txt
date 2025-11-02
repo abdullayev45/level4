@@ -1,0 +1,41 @@
+#include <iostream>
+using namespace std;
+int main() {
+    double n;
+    double ed;
+    char emel;
+    cout << "Ilk eded: ";
+    cin >> n;
+    while (true) {
+        cout << "Emel (+, -, *, /) veya (q): ";
+        cin >> emel;
+
+        if (emel == 'q' || emel == 'Q') {
+            break; 
+        }
+        cout << "Novbeti eded: ";
+        cin >> ed;
+        switch (emel) {
+            case '+':
+                n += ed;
+                break;
+            case '-':
+                n -= ed;
+                break;
+            case '*':
+                n *= ed;
+                break;
+            case '/':
+                if (ed != 0) {
+                    n /= ed;
+                } else {
+                    cout << "Xeta: Sifra bolme olmaz!" << endl;
+                }
+                break;
+            default:
+                cout << "Yanlis emel!" << endl;
+        }
+        cout << "Cari netice: " << n << endl;
+    }
+    cout << "Son netice: " << n << endl;
+}

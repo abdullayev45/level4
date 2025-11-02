@@ -1,0 +1,22 @@
+#include <iostream>
+using namespace std;
+int main() {
+    int n;
+    int cem = 0;
+    cout << "Ededi daxil edin: ";
+    cin >> n;
+    if (n <= 1) {
+        cout << n << " mukemmel eded deyil." << endl;
+        return 0;
+    }
+    for (int i = 1; i < n; i++) {
+        if (n % i == 0) {
+            cem += i;
+        }
+    }
+    if (cem == n) {
+        cout << n << " mukemmel ededdir." << endl;
+    } else {
+        cout << n << " mukemmel eded deyil." << endl;
+    }
+}

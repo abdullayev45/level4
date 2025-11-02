@@ -1,0 +1,16 @@
+#include <iostream>
+using namespace std;
+int main() {
+    for (int n = 1; n <= 1000; n++) {
+        int t = n;
+        int ters = 0;
+        while (t > 0) {
+            int qaliq = t % 10;
+            ters = ters * 10 + qaliq;
+            t /= 10;
+        }
+        if (n == ters) {
+            cout << n << endl;
+        }
+    }
+}
